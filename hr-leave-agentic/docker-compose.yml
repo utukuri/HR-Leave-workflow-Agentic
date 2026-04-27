@@ -1,0 +1,66 @@
+version: "3.9"
+
+services:
+  leave-service:
+    build:
+      context: ./microservices/leave-service
+      dockerfile: ../../Dockerfile.python
+    ports:
+      - "8001:8001"
+    environment:
+      - SQLITE_DB_PATH=/data/leave.db
+      - NOTIFICATION_SERVICE_URL=http://notification-service:8002
+    volumes:
+      - leave-db:/data
+    command: uvicorn main:app --host 0.0.0.0 --port 8001
+
+  notification-service:
+    build:
+      context: ./microservices/notification-service
+      dockerfile: ../../Dockerfile.python
+    ports:
+      - "8002:8002"
+    command: uvicorn main:app --host 0.0.0.0 --port 8002
+
+  mcp-server:
+    build:
+      context: ./mcp-server
+      dockerfile: ../Dockerfile.python
+    ports:
+      - "8003:8003"
+    environment:
+      - LEAVE_SERVICE_URL=http://leave-service:8001
+      - CHROMA_PERSIST_DIR=/chroma
+    volumes:
+      - chroma-data:/chroma
+    depends_on:
+      - leave-service
+    command: uvicorn main:app --host 0.0.0.0 --port 8003
+
+  bff:
+    build:
+      context: ./bff
+      dockerfile: ../Dockerfile.python
+    ports:
+      - "8000:8000"
+    environment:
+      - LEAVE_SERVICE_URL=http://leave-service:8001
+      - MCP_SERVER_URL=http://mcp-server:8003
+      - ANTHROPIC_API_KEY=${ANTHROPIC_API_KEY:-MOCK}
+      - JWT_SECRET=${JWT_SECRET:-hr-leave-agentic-secret-key-2024}
+    depends_on:
+      - mcp-server
+    command: uvicorn main:app --host 0.0.0.0 --port 8000
+
+  ui:
+    build:
+      context: ./ui
+      dockerfile: ../Dockerfile.node
+    ports:
+      - "5173:5173"
+    depends_on:
+      - bff
+
+volumes:
+  leave-db:
+  chroma-data:

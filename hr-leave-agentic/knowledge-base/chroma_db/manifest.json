@@ -1,0 +1,13 @@
+{
+  "collection": "hr_policies",
+  "total_chunks": 5,
+  "model": "all-MiniLM-L6-v2",
+  "chunk_size": 300,
+  "overlap": 50,
+  "sources": [
+    "annual_leave_policy",
+    "casual_leave_policy",
+    "sick_leave_policy"
+  ],
+  "ingested_at": "2026-04-27T17:23:22.661619"
+}

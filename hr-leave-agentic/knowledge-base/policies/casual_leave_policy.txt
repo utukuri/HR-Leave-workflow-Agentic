@@ -1,0 +1,56 @@
+Casual Leave Policy — GlobalCorp HR Handbook v2.4
+=================================================
+
+1. ELIGIBILITY
+--------------
+All permanent employees who have completed their probation period (90 days) are eligible for
+Casual Leave (CL). Contract employees and interns are NOT eligible for casual leave.
+
+2. ENTITLEMENT
+--------------
+- Each employee is entitled to 12 Casual Leave days per calendar year.
+- CL is credited at the beginning of each calendar year (January 1st).
+- New joiners receive pro-rated CL based on joining month.
+- Unused CL does NOT carry forward to the next year (lapsed on December 31st).
+
+3. DURATION & RESTRICTIONS
+---------------------------
+- Maximum 3 consecutive Casual Leave days allowed per application.
+- Casual Leave cannot be combined with Earned Leave (EL) in a single stretch.
+- CL cannot be taken during the notice period.
+- CL cannot be taken during project go-live freeze periods (notified separately).
+- Public holidays or weekends adjacent to CL do NOT count as CL days.
+
+4. APPLICATION PROCEDURE
+-------------------------
+- Employees must apply for CL at least 1 working day in advance (except emergencies).
+- CL application must be submitted through the HR portal or via the AI assistant.
+- Manager approval is required for CL exceeding 1 day.
+- Emergency CL (same-day) must be followed by written communication to the manager.
+
+5. APPROVAL WORKFLOW
+--------------------
+- 1 day CL: Auto-approved if balance is available and no blackout period.
+- 2-3 days CL: Requires manager approval within 24 hours.
+- >3 days: Not allowed under CL; employee must apply for Earned Leave.
+
+6. LEAVE BALANCE DEDUCTION
+---------------------------
+- Leave is deducted from the Casual Leave balance upon approval.
+- If CL balance is insufficient, the shortfall may be adjusted against Earned Leave (EL)
+  with manager consent, or treated as Loss of Pay (LOP).
+
+7. CANCELLATION
+---------------
+- CL can be cancelled up to 1 working day before the leave start date.
+- Cancellations restore the balance immediately.
+
+8. BLACKOUT PERIODS (FY 2024-25)
+---------------------------------
+- Quarter-end periods: March 28–31, June 28–30, September 28–30, December 28–31
+- Annual appraisal week: TBD by HR
+- System upgrade windows: Notified 2 weeks in advance
+
+9. CONTACT
+----------
+For queries: hr-support@globalcorp.com | HR Helpdesk: Ext. 1200

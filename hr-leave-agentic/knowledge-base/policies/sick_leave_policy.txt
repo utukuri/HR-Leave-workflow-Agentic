@@ -1,0 +1,46 @@
+Sick Leave Policy — GlobalCorp HR Handbook v2.4
+===============================================
+
+1. ELIGIBILITY
+--------------
+All employees (permanent, contract, and probationers) are eligible for Sick Leave (SL).
+
+2. ENTITLEMENT
+--------------
+- Permanent employees: 12 Sick Leave days per calendar year.
+- Contract employees: 6 Sick Leave days per calendar year.
+- SL is credited at the beginning of each calendar year.
+- Unused SL carries forward up to a maximum of 30 accumulated days.
+
+3. USAGE
+--------
+- Sick Leave must be used when the employee is medically unfit to work.
+- SL can be taken for medical appointments, illness, or injury.
+- For SL exceeding 3 consecutive days, a medical certificate from a registered
+  physician is mandatory and must be submitted within 2 working days of return.
+
+4. APPLICATION PROCEDURE
+-------------------------
+- Employee must inform their manager before 9:00 AM on the day of absence.
+- SL application must be submitted through the HR portal within 24 hours of returning.
+- The AI assistant can be used to apply for SL: "Apply sick leave for today".
+
+5. MEDICAL CERTIFICATE REQUIREMENT
+------------------------------------
+- 1-3 days: No certificate required.
+- 4+ consecutive days: Medical certificate mandatory.
+- Certificate must be submitted to HR within 2 working days of return.
+
+6. SICK LEAVE DURING PROBATION
+--------------------------------
+- Probationers are entitled to 6 SL days during the probation period.
+- SL during probation may impact confirmation assessment.
+
+7. SICK LEAVE AND HOSPITALISATION
+-----------------------------------
+- Hospitalisation leave (beyond 12 days) may be covered under a separate
+  Medical Leave policy. Please contact HR for details.
+
+8. CONTACT
+----------
+hr-support@globalcorp.com | HR Helpdesk: Ext. 1200
